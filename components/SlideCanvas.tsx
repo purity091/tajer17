@@ -17,7 +17,7 @@ const SlideCanvas: React.FC<SlideCanvasProps> = ({ content, canvasRef }) => {
     <div
       ref={canvasRef}
       id="slide-canvas"
-      className="poster-root relative w-[800px] h-[1000px] overflow-hidden shadow-2xl flex flex-col font-['Tajawal',_'Cairo',_'Almarai',_sans-serif]"
+      className="poster-root relative w-[800px] h-[1000px] overflow-hidden shadow-2xl flex flex-col font-['IBM_Plex_Sans_Arabic',_'Tajawal',_'Cairo',_'Almarai',_sans-serif]"
       style={{ border: `1px solid ${pColor}15`, backgroundColor: bgColor, color: txtColor }}
     >
       {/* Dynamic Style Injection for User Overrides */}

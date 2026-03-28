@@ -110,7 +110,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="flex h-screen w-full bg-[#F8FAFC] overflow-hidden font-['Tajawal',_'Cairo',_sans-serif]" dir="rtl">
+    <div className="flex h-screen w-full bg-[#F8FAFC] overflow-hidden font-['IBM_Plex_Sans_Arabic',_'Tajawal',_'Cairo',_sans-serif]" dir="rtl">
       {/* Sidebar */}
       <div className="w-[400px] bg-white text-slate-700 flex flex-col shadow-2xl border-l border-slate-200 z-[100]">
         {/* Navigation Tabs */}
